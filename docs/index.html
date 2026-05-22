@@ -1,14 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guia de Vinhos & Espumantes</title>
-  <meta name="description" content="Guia de estudo sobre vinhos e espumantes — conceitos, cardápio, harmonização e quiz interativo.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de Vinhos & Espumantes</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+ 
 <header>
   <div class="bubbles">
     <div class="bubble"></div>
@@ -19,7 +18,7 @@
   <h1>Vinhos &amp; <em>Espumantes</em></h1>
   <p class="subtitle">Conceitos, cardápio e harmonizações — tudo para decorar com elegância</p>
 </header>
-
+ 
 <nav id="topnav">
   <a href="#conceitos">Conceitos</a>
   <a href="#espumantes">Espumantes</a>
@@ -30,9 +29,10 @@
   <a href="#flashcards">Flashcards</a>
   <a href="#quiz">Quiz</a>
 </nav>
-
+ 
 <main>
-  <!-- Conteúdo resumido (cópia do index principal) -->
+
+  <!-- ══ CONCEITOS ══ -->
   <section id="conceitos">
     <div class="section-head"><span class="num">01</span><h2>Conceitos Básicos</h2></div>
     <div class="concepts-grid">
@@ -41,40 +41,399 @@
         <h3>Espumante</h3>
         <p>Nome geral dos vinhos com borbulhas. As bolhas vêm de uma segunda fermentação.</p>
       </div>
-    </div>
-  </section>
-
-  <section id="espumantes">
-    <div class="section-head"><span class="num">02</span><h2>Espumantes do Cardápio</h2></div>
-    <div class="wines-grid">
-      <div class="wine-card">
-        <div class="origin">França · Champagne</div>
-        <h3>Veuve Clicquot Brut</h3>
-        <span class="style-badge brut-badge">Brut · Premium</span>
+      <div class="concept-card">
+        <div class="tag">Região</div>
+        <h3>Champagne</h3>
+        <p>Só pode receber esse nome se produzido na região de Champagne, na França. Normalmente mais complexo e elegante.</p>
+      </div>
+      <div class="concept-card">
+        <div class="tag">Origem</div>
+        <h3>Prosecco</h3>
+        <p>Espumante italiano produzido principalmente com a uva Glera. Costuma ser mais leve, fresco e frutado.</p>
+      </div>
+      <div class="concept-card">
+        <div class="tag">Estilo</div>
+        <h3>Brut</h3>
+        <p>Indica espumante seco, com pouco açúcar residual. É o estilo mais gastronômico e versátil.</p>
+      </div>
+      <div class="concept-card">
+        <div class="tag">Estilo</div>
+        <h3>Demi-Sec</h3>
+        <p>Mais adocicado que Brut. Fácil de beber e ótimo para quem gosta de sabores suaves.</p>
+      </div>
+      <div class="concept-card">
+        <div class="tag">Cor</div>
+        <h3>Rosé</h3>
+        <p>Vinho ou espumante rosado. Normalmente apresenta aromas de frutas vermelhas, morango e framboesa.</p>
       </div>
     </div>
   </section>
 
+  <!-- ══ ESPUMANTES DO CARDÁPIO ══ -->
+  <section id="espumantes">
+    <div class="section-head"><span class="num">02</span><h2>Espumantes do Cardápio</h2></div>
+    <div class="wines-grid">
+
+      <div class="wine-card">
+        <div class="origin">França · Champagne</div>
+        <h3>Veuve Clicquot Brut</h3>
+        <span class="style-badge brut-badge">Brut · Premium</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">pão tostado</span><span class="tag-pill">frutas cítricas</span><span class="tag-pill">boa acidez</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">frutos do mar</span><span class="tag-pill">ostras</span><span class="tag-pill">sushi</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Portugal · Espumante</div>
+        <h3>Portal da Calçada Brut</h3>
+        <span class="style-badge brut-badge">Brut</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">leve</span><span class="tag-pill">refrescante</span><span class="tag-pill">frutado</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">entrada</span><span class="tag-pill">happy hour</span><span class="tag-pill">petiscos</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Brasil · Espumante</div>
+        <h3>Miolo Cuvée Brut</h3>
+        <span class="style-badge brut-badge">Brut</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas cítricas</span><span class="tag-pill">maçã verde</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Nota</span><span class="wine-detail-val">Excelente custo-benefício</span></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">saladas</span><span class="tag-pill">peixes</span><span class="tag-pill">queijos leves</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Espanha · Cava</div>
+        <h3>Cava Don Roman Brut Rosé</h3>
+        <span class="style-badge rose-badge">Rosé Brut</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas vermelhas</span><span class="tag-pill">acidez equilibrada</span><span class="tag-pill">refrescante</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">carpaccio</span><span class="tag-pill">salmão</span><span class="tag-pill">japonesa</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Brasil · Espumante Rosé</div>
+        <h3>Chandon Passion Ice Rosé</h3>
+        <span class="style-badge demi-badge">Demi-Sec</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">doce</span><span class="tag-pill">aromático</span><span class="tag-pill">tropical</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Ideal para</span><div class="tags-list"><span class="tag-pill">dias quentes</span><span class="tag-pill">com gelo</span><span class="tag-pill">festas</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">França · Espumante</div>
+        <h3>Veuve Vernay Brut</h3>
+        <span class="style-badge brut-badge">Brut</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">delicado</span><span class="tag-pill">elegante</span><span class="tag-pill">cítrico</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Nota</span><span class="wine-detail-val">Excelente como aperitivo</span></div>
+        </div>
+      </div>
+
+      <div class="wine-card prosecco">
+        <div class="origin">Itália · Prosecco</div>
+        <h3>Prosecco Sperone Brut</h3>
+        <span class="style-badge brut-badge">Brut</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">leve</span><span class="tag-pill">floral</span><span class="tag-pill">frutado</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Ideal para</span><div class="tags-list"><span class="tag-pill">brunch</span><span class="tag-pill">entradas</span><span class="tag-pill">Aperol Spritz</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card sem-alcool">
+        <div class="origin">Brasil · Sem Álcool</div>
+        <h3>Glori Zero Álcool</h3>
+        <span class="style-badge zero-badge">Sem Álcool</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">doce leve</span><span class="tag-pill">refrescante</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Nota</span><span class="wine-detail-val">Opção para quem não consome álcool</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ VINHOS ══ -->
+  <section id="vinhos">
+    <div class="section-head"><span class="num">03</span><h2>Vinhos do Cardápio</h2></div>
+    <div class="wines-grid">
+
+      <div class="wine-card branco">
+        <div class="origin">Brasil · ½ Garrafa · Branco</div>
+        <h3>Miolo Reserva Chardonnay</h3>
+        <span class="style-badge" style="color:var(--gold)">Chardonnay</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas tropicais</span><span class="tag-pill">manteiga leve</span><span class="tag-pill">boa acidez</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">massas brancas</span><span class="tag-pill">peixes</span><span class="tag-pill">frango</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Brasil · ½ Garrafa · Tinto</div>
+        <h3>Miolo Reserva Merlot</h3>
+        <span class="style-badge brut-badge">Merlot</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">macio</span><span class="tag-pill">frutas vermelhas</span><span class="tag-pill">taninos suaves</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Nota</span><span class="wine-detail-val">Ótimo para iniciantes</span></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Brasil · ½ Garrafa · Tinto</div>
+        <h3>Miolo Reserva Cabernet Sauvignon</h3>
+        <span class="style-badge brut-badge">Cabernet Sauvignon</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">ameixa</span><span class="tag-pill">especiarias</span><span class="tag-pill">taninos presentes</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">carnes vermelhas</span><span class="tag-pill">hambúrguer</span><span class="tag-pill">churrasco</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card branco">
+        <div class="origin">Chile · ½ Garrafa · Branco Orgânico</div>
+        <h3>Adobe Chardonnay – Emiliana</h3>
+        <span class="style-badge" style="color:var(--gold)">Chardonnay Orgânico</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">elegante</span><span class="tag-pill">frutas amarelas</span><span class="tag-pill">leve madeira</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Harmoniza</span><div class="tags-list"><span class="tag-pill">frutos do mar</span><span class="tag-pill">massas leves</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card leve">
+        <div class="origin">Chile · ½ Garrafa · Tinto Leve</div>
+        <h3>Cono Sur Bicicleta Pinot Noir</h3>
+        <span class="style-badge" style="color:#9B7EC8">Pinot Noir</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">cereja</span><span class="tag-pill">morango</span><span class="tag-pill">taninos baixos</span></div></div>
+          <div class="wine-detail-row"><span class="wine-detail-label">Nota</span><span class="wine-detail-val">Excelente vinho "fácil de beber"</span></div>
+        </div>
+      </div>
+
+      <div class="wine-card branco">
+        <div class="origin">Chile · ¼ Garrafa · Branco</div>
+        <h3>Biquertt Chardonnay</h3>
+        <span class="style-badge" style="color:var(--gold)">Chardonnay</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas tropicais</span><span class="tag-pill">boa acidez</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Chile · ¼ Garrafa · Tinto</div>
+        <h3>Biquertt Cabernet Sauvignon</h3>
+        <span class="style-badge brut-badge">Cabernet Sauvignon</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas escuras</span><span class="tag-pill">leve especiaria</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card">
+        <div class="origin">Brasil · ¼ Garrafa · Espumante</div>
+        <h3>Chandon Reserve Brut</h3>
+        <span class="style-badge brut-badge">Brut · Premium</span>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">elegante</span><span class="tag-pill">cremoso</span><span class="tag-pill">cítrico</span></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ ROSÉS ══ -->
+  <section id="roses">
+    <div class="section-head"><span class="num">04</span><h2>Rosés do Cardápio</h2></div>
+    <div class="wines-grid">
+
+      <div class="wine-card rosé">
+        <div class="origin">África do Sul · Rosé</div>
+        <h3>Nederburg Classic Rosé</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">morango</span><span class="tag-pill">frutas vermelhas</span><span class="tag-pill">refrescante</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Chile · Rosé</div>
+        <h3>Caliterra Rosé</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">equilibrado</span><span class="tag-pill">floral</span><span class="tag-pill">leve mineralidade</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Chile · Rosé</div>
+        <h3>Bisquertt Rosé Reserva</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">elegante</span><span class="tag-pill">frutas maduras</span><span class="tag-pill">boa acidez</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé sem-alcool">
+        <div class="origin">Chile · Orgânico · Rosé</div>
+        <h3>Taís Rosé Orgânico – Emiliana</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">fresco</span><span class="tag-pill">leve</span><span class="tag-pill">sustentável</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Chile · Vale do Maule · Rosé</div>
+        <h3>J. Bouchon Reserva Rosé</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutas vermelhas</span><span class="tag-pill">toque floral</span><span class="tag-pill">elegante</span></div></div>
+        </div>
+      </div>
+
+      <div class="wine-card rosé">
+        <div class="origin">Brasil · Flores da Cunha · Rosé</div>
+        <h3>Unus Merlot/Rosé</h3>
+        <div class="wine-details">
+          <div class="wine-detail-row"><span class="wine-detail-label">Perfil</span><div class="tags-list"><span class="tag-pill">frutado</span><span class="tag-pill">macio</span><span class="tag-pill">refrescante</span></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ HARMONIZAÇÃO ══ -->
   <section id="harmonizacao">
     <div class="section-head"><span class="num">05</span><h2>Harmonização Rápida</h2></div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Bebida</th><th>Combina com</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Bebida</th>
+            <th>Combina com</th>
+          </tr>
+        </thead>
         <tbody>
           <tr><td>Brut</td><td>Frutos do mar, sushi, queijos leves</td></tr>
+          <tr><td>Demi-Sec</td><td>Sobremesas e frutas</td></tr>
+          <tr><td>Rosé</td><td>Salmão, culinária japonesa, carpaccio</td></tr>
+          <tr><td>Cabernet Sauvignon</td><td>Carnes vermelhas, hambúrguer, churrasco</td></tr>
+          <tr><td>Chardonnay</td><td>Massas brancas, peixes, frango</td></tr>
+          <tr><td>Pinot Noir</td><td>Massas leves, frios</td></tr>
+          <tr><td>Merlot</td><td>Massas com molho, carnes leves, queijos</td></tr>
+          <tr><td>Prosecco</td><td>Brunch, entradas, drinks como Aperol Spritz</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
+  <!-- ══ UVAS ══ -->
+  <section id="uvas">
+    <div class="section-head"><span class="num">06</span><h2>Uvas Principais</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Uva</th>
+            <th>Tipo</th>
+            <th>Características</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Chardonnay</td><td>Branco</td><td>Amanteigado, elegante, frutas tropicais e amarelas</td></tr>
+          <tr><td>Merlot</td><td>Tinto</td><td>Macio, frutado, taninos suaves — ótimo para iniciantes</td></tr>
+          <tr><td>Cabernet Sauvignon</td><td>Tinto</td><td>Forte e estruturado, ameixa, especiarias, taninos marcantes</td></tr>
+          <tr><td>Pinot Noir</td><td>Tinto Leve</td><td>Delicado, elegante, cereja e morango, taninos baixos</td></tr>
+          <tr><td>Glera</td><td>Prosecco</td><td>Leve, floral, frutado — base do Prosecco italiano</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <br>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>País</th>
+            <th>Destaque</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>França 🇫🇷</td><td>Champagne sofisticado e complexo</td></tr>
+          <tr><td>Itália 🇮🇹</td><td>Prosecco leve e frutado</td></tr>
+          <tr><td>Espanha 🇪🇸</td><td>Cava mais seco e estruturado</td></tr>
+          <tr><td>Brasil 🇧🇷</td><td>Ótimo custo-benefício em espumantes</td></tr>
+          <tr><td>Chile 🇨🇱</td><td>Vinhos equilibrados e fáceis de beber</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══ FLASHCARDS ══ -->
   <section id="flashcards">
     <div class="section-head"><span class="num">07</span><h2>Flashcards</h2></div>
     <p class="flash-hint">Passe o mouse (ou toque) para revelar a resposta</p>
     <div class="flash-grid">
-      <div class="flash-card" onclick="this.classList.toggle('flipped')"><div class="flash-inner"><div class="flash-front">Brut</div><div class="flash-back">Espumante seco.</div></div></div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Brut</div>
+          <div class="flash-back">Espumante seco, pouco açúcar residual. O estilo mais gastronômico e versátil.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Demi-Sec</div>
+          <div class="flash-back">Mais adocicado que Brut. Ideal para sobremesas e frutas.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Champagne</div>
+          <div class="flash-back">Produzido somente na região de Champagne, França. Mais complexo e elegante.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Prosecco</div>
+          <div class="flash-back">Espumante italiano da uva Glera. Leve, fresco e frutado.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Chardonnay</div>
+          <div class="flash-back">Uva branca. Perfil amanteigado, elegante, frutas tropicais e boa acidez.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Merlot</div>
+          <div class="flash-back">Tinto macio, frutas vermelhas, taninos suaves. Ótimo para iniciantes.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Cabernet Sauvignon</div>
+          <div class="flash-back">Tinto forte e estruturado. Ameixa, especiarias, taninos marcantes. Combina com carnes.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Pinot Noir</div>
+          <div class="flash-back">Tinto leve e delicado. Cereja, morango, taninos baixos. Fácil de beber.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Veuve Clicquot</div>
+          <div class="flash-back">Champagne francês premium. Pão tostado, frutas cítricas. Harmoniza com ostras e sushi.</div>
+        </div>
+      </div>
+      <div class="flash-card" onclick="this.classList.toggle('flipped')">
+        <div class="flash-inner">
+          <div class="flash-front">Chandon Passion Ice</div>
+          <div class="flash-back">Rosé Demi-Sec brasileiro. Doce, aromático, tropical. Ideal com gelo em dias quentes.</div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- ══ QUIZ ══ -->
   <section id="quiz">
     <div class="section-head"><span class="num">08</span><h2>Quiz de Fixação</h2></div>
     <div class="quiz-box">
@@ -95,6 +454,91 @@
   &copy; Guia de Vinhos &amp; Espumantes — Material de estudo
 </footer>
 
-<script src="js/app.js" defer></script>
+<script>
+// ── NAV ACTIVE ──
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('nav a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+});
+ 
+// ── QUIZ ──
+const questions = [
+  { q: "O que significa 'Brut' em um espumante?", opts: ["Muito doce", "Seco, com pouco açúcar residual", "Sem álcool", "Produzido na França"], ans: 1 },
+  { q: "Qual espumante só pode receber esse nome se produzido na região homônima da França?", opts: ["Prosecco", "Cava", "Champagne", "Chandon"], ans: 2 },
+  { q: "A uva Glera é a base de qual espumante?", opts: ["Champagne", "Cava", "Espumante brasileiro", "Prosecco"], ans: 3 },
+  { q: "Qual vinho harmoniza melhor com carnes vermelhas e churrasco?", opts: ["Chardonnay", "Pinot Noir", "Cabernet Sauvignon", "Prosecco Brut"], ans: 2 },
+  { q: "O Miolo Reserva Merlot é descrito como:", opts: ["Forte, com taninos marcantes", "Macio, frutas vermelhas, taninos suaves", "Floral e muito seco", "Com notas de pão tostado"], ans: 1 },
+  { q: "Qual estilo de espumante é mais indicado para sobremesas?", opts: ["Brut", "Extra Brut", "Demi-Sec", "Nature"], ans: 2 },
+  { q: "O Prosecco Sperone Brut é muito usado em qual drink famoso?", opts: ["Mojito", "Aperol Spritz", "Margarita", "Caipirinha"], ans: 1 },
+  { q: "O Chandon Passion Ice Rosé é classificado como:", opts: ["Brut", "Extra Brut", "Demi-Sec", "Nature"], ans: 2 },
+  { q: "Qual país é destacado por Champagnes sofisticados e complexos?", opts: ["Itália", "Espanha", "Brasil", "França"], ans: 3 },
+  { q: "O Cono Sur Bicicleta é feito com qual uva?", opts: ["Chardonnay", "Merlot", "Pinot Noir", "Cabernet Sauvignon"], ans: 2 },
+];
+ 
+let current = 0, score = 0, answered = false;
+ 
+function loadQuestion() {
+  const q = questions[current];
+  document.getElementById('q-label').textContent = `PERGUNTA ${current+1} / ${questions.length}`;
+  document.getElementById('question-text').textContent = q.q;
+  document.getElementById('feedback').textContent = '';
+  document.getElementById('btn-next').style.display = 'none';
+  answered = false;
+ 
+  const opts = document.getElementById('options');
+  opts.innerHTML = '';
+  q.opts.forEach((o, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    btn.textContent = o;
+    btn.onclick = () => answer(i, btn);
+    opts.appendChild(btn);
+  });
+  updateScore();
+}
+ 
+function answer(i, btn) {
+  if (answered) return;
+  answered = true;
+  const q = questions[current];
+  const btns = document.querySelectorAll('.opt-btn');
+  btns.forEach(b => b.disabled = true);
+  if (i === q.ans) {
+    btn.classList.add('correct');
+    document.getElementById('feedback').textContent = '✓ Correto!';
+    score++;
+  } else {
+    btn.classList.add('wrong');
+    btns[q.ans].classList.add('correct');
+    document.getElementById('feedback').textContent = '✗ Incorreto. A resposta correta está destacada.';
+  }
+  updateScore();
+  document.getElementById('btn-next').style.display = current < questions.length - 1 ? 'inline-block' : 'none';
+  if (current === questions.length - 1) {
+    setTimeout(() => {
+      document.getElementById('feedback').textContent =
+        `Fim do quiz! Você acertou ${score} de ${questions.length}. ${score >= 8 ? '🍾 Excelente!' : score >= 5 ? '👍 Bom trabalho!' : '📖 Revise e tente novamente.'}`;
+    }, 300);
+  }
+}
+ 
+function nextQuestion() {
+  current++;
+  if (current < questions.length) loadQuestion();
+}
+ 
+function updateScore() {
+  document.getElementById('score-display').textContent = `${score} acerto${score !== 1 ? 's' : ''}`;
+}
+ 
+loadQuestion();
+</script>
 </body>
 </html>
