@@ -1,155 +1,322 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Guia de estudo sobre vinhos e espumantes — conceitos, cardápio, harmonização e quiz interativo.">
-  <title>Guia de Vinhos &amp; Espumantes</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<!-- ══ HEADER ══ -->
-<header>
-  <div class="bubbles-deco" aria-hidden="true">
-    <div class="bub"></div>
-    <div class="bub"></div>
-    <div class="bub"></div>
-  </div>
-  <p class="hero-label">Guia de Estudo</p>
-  <h1>Vinhos &amp; <em>Espumantes</em></h1>
-  <p class="hero-sub">Conceitos, cardápio, harmonizações e quiz — tudo para memorizar com elegância</p>
-</header>
-
-<!-- ══ NAV ══ -->
-<nav id="mainnav" aria-label="Seções do guia">
-  <a href="#conceitos">Conceitos</a>
-  <a href="#espumantes">Espumantes</a>
-  <a href="#vinhos">Vinhos</a>
-  <a href="#roses">Rosés</a>
-  <a href="#harmonizacao">Harmonização</a>
-  <a href="#uvas">Uvas</a>
-  <a href="#flashcards">Flashcards</a>
-  <a href="#quiz">Quiz</a>
-</nav>
-
-<!-- ══ MAIN ══ -->
-<main>
-
-  <!-- 01 · CONCEITOS -->
-  <section id="conceitos">
-    <div class="section-head">
-      <span class="section-num">01</span>
-      <h2>Conceitos Básicos</h2>
-    </div>
-    <div class="grid-concepts" id="conceitos-grid"></div>
-  </section>
-
-  <!-- 02 · ESPUMANTES -->
-  <section id="espumantes">
-    <div class="section-head">
-      <span class="section-num">02</span>
-      <h2>Espumantes do Cardápio</h2>
-    </div>
-    <div class="grid-wines" id="espumantes-grid"></div>
-  </section>
-
-  <!-- 03 · VINHOS -->
-  <section id="vinhos">
-    <div class="section-head">
-      <span class="section-num">03</span>
-      <h2>Vinhos do Cardápio</h2>
-    </div>
-    <div class="grid-wines" id="vinhos-grid"></div>
-  </section>
-
-  <!-- 04 · ROSÉS -->
-  <section id="roses">
-    <div class="section-head">
-      <span class="section-num">04</span>
-      <h2>Rosés do Cardápio</h2>
-    </div>
-    <div class="grid-wines" id="roses-grid"></div>
-  </section>
-
-  <!-- 05 · HARMONIZAÇÃO -->
-  <section id="harmonizacao">
-    <div class="section-head">
-      <span class="section-num">05</span>
-      <h2>Harmonização Rápida</h2>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>Bebida</th><th>Combina com</th></tr>
-        </thead>
-        <tbody id="harm-tbody"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- 06 · UVAS & PAÍSES -->
-  <section id="uvas">
-    <div class="section-head">
-      <span class="section-num">06</span>
-      <h2>Uvas &amp; Países</h2>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>Uva</th><th>Tipo</th><th>Características</th></tr>
-        </thead>
-        <tbody id="uvas-tbody"></tbody>
-      </table>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>País</th><th>Destaque</th></tr>
-        </thead>
-        <tbody id="paises-tbody"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- 07 · FLASHCARDS -->
-  <section id="flashcards">
-    <div class="section-head">
-      <span class="section-num">07</span>
-      <h2>Flashcards</h2>
-    </div>
-    <p class="flash-hint">Clique ou toque para revelar a resposta</p>
-    <div class="grid-flash" id="flash-grid"></div>
-  </section>
-
-  <!-- 08 · QUIZ -->
-  <section id="quiz">
-    <div class="section-head">
-      <span class="section-num">08</span>
-      <h2>Quiz de Fixação</h2>
-    </div>
-    <div class="quiz-wrap">
-      <div class="quiz-label" id="q-label">PERGUNTA 1 / 10</div>
-      <div class="quiz-progress"><div class="quiz-bar" id="q-bar" style="width:0%"></div></div>
-      <div class="quiz-q" id="q-text"></div>
-      <div class="quiz-opts" id="q-opts"></div>
-      <div class="quiz-feedback" id="q-feedback"></div>
-      <div class="quiz-nav">
-        <button class="btn-next" id="q-next" style="display:none">Próxima →</button>
-        <span class="quiz-score" id="q-score"></span>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<!-- ══ FOOTER ══ -->
-<footer>
-  <p>Guia de Vinhos &amp; Espumantes &mdash; Material de estudo</p>
-</footer>
-
-<!-- scripts -->
-<script src="data/vinhos.js"></script>
-<script src="js/app.js"></script>
-</body>
-</html>
+:root {
+    --wine: #6B1A2A;
+    --wine-light: #8B2A3E;
+    --gold: #C8A96E;
+    --gold-light: #E2C78A;
+    --cream: #F5EFE0;
+    --cream-dark: #EDE3CB;
+    --ink: #1C1008;
+    --muted: #7A6A54;
+    --bubble: #D4EAF0;
+  }
+ 
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+  body {
+    background-color: var(--cream);
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+ 
+  /* ── HERO ── */
+  header {
+    position: relative;
+    background: var(--wine);
+    color: var(--cream);
+    text-align: center;
+    padding: 80px 24px 60px;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(200,169,110,.18) 0%, transparent 70%),
+                radial-gradient(ellipse at 75% 20%, rgba(255,255,255,.06) 0%, transparent 60%);
+  }
+  .hero-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+    opacity: 0; animation: fadeUp .6s .1s forwards;
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    opacity: 0; animation: fadeUp .7s .25s forwards;
+  }
+  header h1 em { font-style: italic; color: var(--gold-light); }
+  header p.subtitle {
+    margin-top: 16px;
+    font-weight: 300;
+    font-size: 1.1rem;
+    color: rgba(245,239,224,.75);
+    opacity: 0; animation: fadeUp .7s .4s forwards;
+  }
+  .bubbles {
+    position: absolute; top: 0; right: 60px; height: 100%;
+    display: flex; flex-direction: column; justify-content: space-evenly;
+    pointer-events: none;
+  }
+  .bubble {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: rgba(255,255,255,.2);
+    animation: rise 4s ease-in infinite;
+  }
+  .bubble:nth-child(2) { width:5px; height:5px; animation-delay:1s; animation-duration:5s; }
+  .bubble:nth-child(3) { width:11px; height:11px; animation-delay:2.5s; animation-duration:3.5s; }
+  @keyframes rise { 0%{transform:translateY(0);opacity:.8} 100%{transform:translateY(-120px);opacity:0} }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:none} }
+ 
+  /* ── NAV PILLS ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(245,239,224,.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--cream-dark);
+    padding: 12px 16px;
+    display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;
+  }
+  nav a {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); text-decoration: none;
+    padding: 6px 14px; border-radius: 20px;
+    border: 1px solid transparent;
+    transition: all .2s;
+  }
+  nav a:hover, nav a.active {
+    color: var(--wine); border-color: var(--wine);
+    background: rgba(107,26,42,.06);
+  }
+ 
+  /* ── LAYOUT ── */
+  main { max-width: 1100px; margin: 0 auto; padding: 60px 20px 100px; }
+ 
+  section { margin-bottom: 80px; }
+  .section-head {
+    display: flex; align-items: center; gap: 16px; margin-bottom: 36px;
+  }
+  .section-head .num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px; letter-spacing: 3px;
+    color: var(--gold); min-width: 28px;
+  }
+  .section-head h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 400;
+    color: var(--wine);
+  }
+  .section-head::after {
+    content: ''; flex: 1; height: 1px;
+    background: linear-gradient(to right, var(--cream-dark), transparent);
+  }
+ 
+  /* ── CONCEPT CARDS ── */
+  .concepts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .concept-card {
+    background: #fff;
+    border: 1px solid var(--cream-dark);
+    border-radius: 4px;
+    padding: 28px 24px;
+    position: relative;
+    transition: transform .25s, box-shadow .25s;
+  }
+  .concept-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(107,26,42,.12);
+  }
+  .concept-card .tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 8px;
+  }
+  .concept-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 400;
+    color: var(--wine); margin-bottom: 10px;
+  }
+  .concept-card p { font-weight: 300; color: var(--muted); font-size: .95rem; }
+ 
+  /* ── WINE CARDS ── */
+  .wines-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 24px;
+  }
+  .wine-card {
+    background: #fff;
+    border-left: 4px solid var(--wine);
+    border-radius: 0 4px 4px 0;
+    padding: 28px 24px 24px;
+    transition: box-shadow .25s, transform .25s;
+  }
+  .wine-card:hover {
+    box-shadow: 0 8px 28px rgba(107,26,42,.14);
+    transform: translateY(-3px);
+  }
+  .wine-card.rosé { border-left-color: #C9607A; }
+  .wine-card.prosecco { border-left-color: #7AAECC; }
+  .wine-card.sem-alcool { border-left-color: #8FB86E; }
+  .wine-card.branco { border-left-color: #BFA45A; }
+  .wine-card.leve { border-left-color: #9B7EC8; }
+ 
+  .wine-card .origin {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 6px;
+  }
+  .wine-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700;
+    color: var(--ink); margin-bottom: 4px;
+  }
+  .wine-card .style-badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px;
+    text-transform: uppercase; padding: 3px 10px;
+    border-radius: 20px; border: 1px solid currentColor;
+    margin-bottom: 14px;
+  }
+  .brut-badge { color: var(--wine); }
+  .rose-badge { color: #C9607A; }
+  .demi-badge { color: #A07838; }
+  .zero-badge { color: #8FB86E; }
+ 
+  .wine-details { display: flex; flex-direction: column; gap: 10px; }
+  .wine-detail-row { display: flex; gap: 10px; align-items: flex-start; }
+  .wine-detail-label {
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--gold);
+    min-width: 90px; padding-top: 3px;
+  }
+  .wine-detail-val {
+    font-weight: 300; font-size: .9rem; color: var(--ink);
+  }
+  .tags-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag-pill {
+    background: var(--cream); border: 1px solid var(--cream-dark);
+    border-radius: 20px; padding: 2px 10px;
+    font-size: .82rem; color: var(--muted);
+  }
+ 
+  /* ── TABLE ── */
+  .table-wrap { overflow-x: auto; border-radius: 4px; border: 1px solid var(--cream-dark); }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  thead tr { background: var(--wine); color: var(--cream); }
+  thead th {
+    font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px;
+    text-transform: uppercase; font-weight: 400;
+    padding: 14px 18px; text-align: left;
+  }
+  tbody tr { border-bottom: 1px solid var(--cream-dark); transition: background .15s; }
+  tbody tr:hover { background: rgba(107,26,42,.04); }
+  tbody td { padding: 12px 18px; font-weight: 300; }
+  tbody td:first-child { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; }
+ 
+  /* ── FLASH CARDS ── */
+  .flash-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .flash-card {
+    cursor: pointer;
+    perspective: 600px;
+    height: 130px;
+  }
+  .flash-inner {
+    position: relative; width: 100%; height: 100%;
+    transform-style: preserve-3d; transition: transform .5s;
+  }
+  .flash-card:hover .flash-inner,
+  .flash-card.flipped .flash-inner { transform: rotateY(180deg); }
+  .flash-front, .flash-back {
+    position: absolute; inset: 0; backface-visibility: hidden;
+    border-radius: 4px; display: flex;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 16px;
+  }
+  .flash-front {
+    background: var(--wine); color: var(--cream);
+    font-family: 'Playfair Display', serif; font-size: 1.15rem;
+  }
+  .flash-back {
+    background: var(--gold); color: var(--ink);
+    transform: rotateY(180deg);
+    font-weight: 300; font-size: .92rem;
+  }
+  .flash-hint {
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px;
+    text-align: center; color: var(--muted); margin-bottom: 12px;
+  }
+ 
+  /* ── QUIZ ── */
+  .quiz-box {
+    background: var(--wine); color: var(--cream);
+    border-radius: 6px; padding: 40px;
+    max-width: 680px; margin: 0 auto;
+  }
+  .quiz-box .q-label {
+    font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+    color: var(--gold); margin-bottom: 12px;
+  }
+  .quiz-box .question {
+    font-family: 'Playfair Display', serif; font-size: 1.5rem;
+    font-weight: 400; margin-bottom: 28px; line-height: 1.4;
+  }
+  .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+  .opt-btn {
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2);
+    color: var(--cream); font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem; padding: 12px 18px; text-align: left;
+    border-radius: 4px; cursor: pointer; transition: all .2s;
+  }
+  .opt-btn:hover { background: rgba(200,169,110,.2); border-color: var(--gold); }
+  .opt-btn.correct { background: rgba(143,184,110,.25); border-color: #8FB86E; }
+  .opt-btn.wrong { background: rgba(201,96,122,.2); border-color: #C9607A; }
+  .opt-btn:disabled { cursor: default; }
+  .quiz-feedback {
+    min-height: 28px; font-style: italic; font-size: .95rem;
+    color: var(--gold-light); margin-bottom: 16px;
+  }
+  .quiz-nav { display: flex; gap: 12px; align-items: center; }
+  .btn-next {
+    background: var(--gold); color: var(--wine);
+    border: none; font-family: 'DM Mono', monospace;
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    padding: 10px 22px; border-radius: 3px; cursor: pointer;
+    transition: opacity .2s;
+  }
+  .btn-next:hover { opacity: .85; }
+  .score-display {
+    font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px;
+    color: rgba(245,239,224,.55);
+  }
+ 
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px;
+    color: var(--muted); border-top: 1px solid var(--cream-dark);
+  }
+ 
+  @media(max-width:600px) {
+    .concepts-grid, .wines-grid, .flash-grid { grid-template-columns: 1fr; }
+    .quiz-box { padding: 28px 20px; }
+    header { padding: 56px 16px 40px; }
+    .bubbles { right: 16px; }
+  }
