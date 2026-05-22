@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Vinhos & Espumantes</title>
+  <meta name="description" content="Guia de estudo sobre vinhos e espumantes — conceitos, cardápio, harmonização e quiz interativo.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="bubbles">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+  <p class="hero-label">Guia de estudo</p>
+  <h1>Vinhos &amp; <em>Espumantes</em></h1>
+  <p class="subtitle">Conceitos, cardápio e harmonizações — tudo para decorar com elegância</p>
+</header>
+
+<nav id="topnav">
+  <a href="#conceitos">Conceitos</a>
+  <a href="#espumantes">Espumantes</a>
+  <a href="#vinhos">Vinhos</a>
+  <a href="#roses">Rosés</a>
+  <a href="#harmonizacao">Harmonização</a>
+  <a href="#uvas">Uvas</a>
+  <a href="#flashcards">Flashcards</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<main>
+  <!-- Conteúdo resumido (cópia do index principal) -->
+  <section id="conceitos">
+    <div class="section-head"><span class="num">01</span><h2>Conceitos Básicos</h2></div>
+    <div class="concepts-grid">
+      <div class="concept-card">
+        <div class="tag">Categoria</div>
+        <h3>Espumante</h3>
+        <p>Nome geral dos vinhos com borbulhas. As bolhas vêm de uma segunda fermentação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="espumantes">
+    <div class="section-head"><span class="num">02</span><h2>Espumantes do Cardápio</h2></div>
+    <div class="wines-grid">
+      <div class="wine-card">
+        <div class="origin">França · Champagne</div>
+        <h3>Veuve Clicquot Brut</h3>
+        <span class="style-badge brut-badge">Brut · Premium</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="harmonizacao">
+    <div class="section-head"><span class="num">05</span><h2>Harmonização Rápida</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Bebida</th><th>Combina com</th></tr></thead>
+        <tbody>
+          <tr><td>Brut</td><td>Frutos do mar, sushi, queijos leves</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="flashcards">
+    <div class="section-head"><span class="num">07</span><h2>Flashcards</h2></div>
+    <p class="flash-hint">Passe o mouse (ou toque) para revelar a resposta</p>
+    <div class="flash-grid">
+      <div class="flash-card" onclick="this.classList.toggle('flipped')"><div class="flash-inner"><div class="flash-front">Brut</div><div class="flash-back">Espumante seco.</div></div></div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <div class="section-head"><span class="num">08</span><h2>Quiz de Fixação</h2></div>
+    <div class="quiz-box">
+      <div class="q-label" id="q-label">PERGUNTA 1 / 10</div>
+      <div class="question" id="question-text"></div>
+      <div class="options" id="options"></div>
+      <div class="quiz-feedback" id="feedback"></div>
+      <div class="quiz-nav">
+        <button class="btn-next" id="btn-next" onclick="nextQuestion()" style="display:none">Próxima →</button>
+        <span class="score-display" id="score-display"></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; Guia de Vinhos &amp; Espumantes — Material de estudo
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
